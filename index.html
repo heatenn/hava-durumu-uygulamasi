@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hava Durumu Uygulaması</title>
+  <meta name="description" content="OpenWeatherMap API ile anlık hava durumu ve 5 günlük tahmin" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container">
+      <h1 class="app-title">Hava Durumu</h1>
+      <form id="search-form" class="search" autocomplete="off">
+        <input id="city-input" class="search-input" type="text" placeholder="Şehir adı girin (örn: İstanbul)" aria-label="Şehir" required />
+        <button class="search-btn" type="submit" aria-label="Ara">Ara</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="status" id="status" aria-live="polite"></section>
+
+    <section class="current" id="current" hidden>
+      <h2 class="section-title">Anlık Hava Durumu</h2>
+      <div class="card current-card" id="current-card"></div>
+    </section>
+
+    <section class="forecast" id="forecast" hidden>
+      <h2 class="section-title">5 Günlük Tahmin</h2>
+      <div class="forecast-grid" id="forecast-grid"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container">
+      <p>
+        Veriler <a href="https://openweathermap.org/" target="_blank" rel="noopener noreferrer">OpenWeatherMap</a> tarafından sağlanmaktadır.
+      </p>
+    </div>
+  </footer>
+
+  <!-- config.js: yerelde API anahtarınızı tanımlayın (README'ye bakın) -->
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
+
+

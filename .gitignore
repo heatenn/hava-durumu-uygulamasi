@@ -1,0 +1,9 @@
+# Yerel config ve IDE dosyaları
+config.js
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+
+
